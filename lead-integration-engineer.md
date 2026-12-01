@@ -44,4 +44,4 @@ Their Planning & Scheduling Optimisation (PSO) platform is used by large service
 
 ## Apply
 
-Send your CV, or just say hello, on [LinkedIn](https://www.linkedin.com/company/oxygendigital) or by email to **candice.thomson@oxygendigital.com**.
+Send your CV, or just say hello, on [LinkedIn](https://www.linkedin.com/company/oxygendigital) or by email to **candice.thomson@oxygendigital.ai**.
